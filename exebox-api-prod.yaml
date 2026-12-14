@@ -1,0 +1,6 @@
+application:
+  profile: "PROD"
+  message: "This is Prod Branch (Config-Server)"
+  version: "3.2"
+  email: "{cipher}bddf1e81db43d1b8bc9900537436d443d8be2033a240b0a37d4e51739aadbc84"
+  key: "PROD KEY (UPDATED - Using Cloud Bus V2)"

@@ -1,0 +1,6 @@
+application:
+  profile: "DEV"
+  message: "This is DEV Branch (Config-Server)"
+  version: "5.3"
+  email: "{cipher}461282f371d2e155a697d9d6c7c1eb6dcf61828a5cefc74f47c742e301a551d4"
+  key: "DEV KEY (UPDATED - Using Cloud Bus V2)"

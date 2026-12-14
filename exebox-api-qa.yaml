@@ -1,0 +1,6 @@
+application:
+  profile: "QA"
+  message: "This is QA Branch (Config-Server)"
+  version: "4.1"
+  email: "{cipher}6d35c4256e49792c000f4eff6658c5e94d221292a7e7a0a1b74a28abb1e99a1d"
+  key: "QA KEY (UPDATED - Using Cloud Bus V2)"
